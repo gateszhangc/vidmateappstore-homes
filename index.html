@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VidMate – Best Video & Music Downloader for Android | Free APK 2025</title>
+    <meta name="description" content="Download VidMate APK — the best video & music downloader for Android. Free download videos from YouTube, TikTok, Instagram, Facebook, WhatsApp and 1000+ sites. HD quality, MP3 support, no ads.">
+    <meta name="keywords" content="VidMate, VidMate download, VidMate APK, video downloader, music downloader, YouTube downloader, TikTok downloader, Instagram downloader, Facebook video downloader, Android downloader, HD video download, free video downloader, VidMate app">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="apple-touch-icon" href="favicon.svg">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+    <meta property="og:title" content="VidMate – Best Video & Music Downloader for Android">
+    <meta property="og:description" content="Free download VidMate APK. Download videos from YouTube, TikTok, Instagram, Facebook and 1000+ sites in HD quality.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="logo.svg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="VidMate – Best Video & Music Downloader for Android">
+    <meta name="twitter:description" content="Free download VidMate APK. Download videos from YouTube, TikTok, Instagram, Facebook and 1000+ sites in HD quality.">
+    <link rel="canonical" href="https://vidmateappstore.com/">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root {
+            --bg: #0a0a0f;
+            --surface: #12121a;
+            --border: #1e1e2a;
+            --text: #e8e8ed;
+            --text-secondary: #8888a0;
+            --accent: #ff6b35;
+            --accent-hover: #e85a2a;
+            --accent-muted: rgba(255, 107, 53, 0.1);
+            --radius: 12px;
+            --max-width: 1080px;
+        }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* --- Navigation --- */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            background: rgba(10, 10, 15, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+        }
+        .nav-inner {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 64px;
+        }
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 700;
+            font-size: 18px;
+            text-decoration: none;
+            color: var(--text);
+        }
+        .nav-logo img { width: 32px; height: 32px; }
+        .nav-links { display: flex; gap: 28px; align-items: center; }
+        .nav-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: var(--text); }
+        .nav-cta {
+            background: var(--accent);
+            color: #fff !important;
+            padding: 8px 20px;
+            border-radius: 8px;
+            font-weight: 600;
+        }
+        .nav-cta:hover { background: var(--accent-hover); }
+
+        /* --- Hero --- */
+        .hero {
+            padding: 160px 24px 100px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(ellipse at 30% 50%, rgba(255, 107, 53, 0.06) 0%, transparent 50%),
+                        radial-gradient(ellipse at 70% 50%, rgba(232, 69, 92, 0.04) 0%, transparent 50%);
+            pointer-events: none;
+        }
+        .hero-inner { position: relative; max-width: 760px; margin: 0 auto; }
+        .hero-logo { width: 80px; height: 80px; margin-bottom: 24px; }
+        .hero h1 {
+            font-size: 52px;
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            letter-spacing: -1px;
+        }
+        .hero h1 span { color: var(--accent); }
+        .hero p {
+            font-size: 18px;
+            color: var(--text-secondary);
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .hero-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 16px 36px;
+            background: var(--accent);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: 600;
+            font-size: 16px;
+            transition: transform 0.15s, box-shadow 0.2s;
+            border: none;
+            cursor: pointer;
+        }
+        .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(255, 107, 53, 0.3); }
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 16px 36px;
+            background: transparent;
+            color: var(--text);
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: 600;
+            font-size: 16px;
+            border: 1px solid var(--border);
+            transition: border-color 0.2s, background 0.2s;
+        }
+        .btn-secondary:hover { border-color: var(--text-secondary); background: rgba(255,255,255,0.03); }
+
+        /* --- Stats bar --- */
+        .stats-bar {
+            max-width: var(--max-width);
+            margin: -20px auto 80px;
+            padding: 0 24px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1px;
+            background: var(--border);
+            border-radius: var(--radius);
+            overflow: hidden;
+            border: 1px solid var(--border);
+        }
+        .stat-item {
+            background: var(--surface);
+            padding: 32px 24px;
+            text-align: center;
+        }
+        .stat-number {
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--accent);
+            margin-bottom: 4px;
+        }
+        .stat-label { font-size: 14px; color: var(--text-secondary); }
+
+        /* --- Sections --- */
+        section { padding: 100px 24px; }
+        .section-inner { max-width: var(--max-width); margin: 0 auto; }
+        .section-label {
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--accent);
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .section-title {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            line-height: 1.2;
+        }
+        .section-subtitle {
+            font-size: 16px;
+            color: var(--text-secondary);
+            max-width: 560px;
+            margin-bottom: 48px;
+        }
+
+        /* --- Features grid --- */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1px;
+            background: var(--border);
+            border-radius: var(--radius);
+            overflow: hidden;
+            border: 1px solid var(--border);
+        }
+        .feature-card {
+            background: var(--surface);
+            padding: 32px 28px;
+        }
+        .feature-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 10px;
+            background: var(--accent-muted);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 16px;
+            font-size: 20px;
+        }
+        .feature-card h3 {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        .feature-card p {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+
+        /* --- Steps --- */
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+        .step {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 32px 28px;
+            position: relative;
+        }
+        .step-number {
+            font-size: 48px;
+            font-weight: 800;
+            color: var(--accent);
+            opacity: 0.2;
+            position: absolute;
+            top: 16px;
+            right: 24px;
+            line-height: 1;
+        }
+        .step h3 {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        .step p { font-size: 14px; color: var(--text-secondary); }
+
+        /* --- FAQ --- */
+        .faq-list { max-width: 720px; }
+        .faq-item {
+            border-bottom: 1px solid var(--border);
+            padding: 24px 0;
+        }
+        .faq-item:first-child { padding-top: 0; }
+        .faq-question {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            user-select: none;
+        }
+        .faq-question::after {
+            content: '+';
+            font-size: 20px;
+            color: var(--text-secondary);
+            transition: transform 0.2s;
+        }
+        .faq-item.open .faq-question::after { transform: rotate(45deg); }
+        .faq-answer {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+        .faq-item.open .faq-answer { max-height: 300px; padding-top: 8px; }
+
+        /* --- Footer --- */
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 48px 24px;
+            text-align: center;
+        }
+        .footer-inner { max-width: var(--max-width); margin: 0 auto; }
+        .footer-logo { display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 16px; }
+        .footer-logo img { width: 24px; height: 24px; }
+        .footer-logo span { font-weight: 700; font-size: 16px; }
+        footer p { font-size: 13px; color: var(--text-secondary); }
+
+        /* --- Screenshots / Preview --- */
+        .preview-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+        }
+        .preview-item {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 32px 20px;
+            text-align: center;
+        }
+        .preview-item .mock-icon {
+            font-size: 36px;
+            margin-bottom: 12px;
+            opacity: 0.6;
+        }
+        .preview-item h4 { font-size: 14px; font-weight: 600; margin-bottom: 4px; }
+        .preview-item p { font-size: 12px; color: var(--text-secondary); }
+
+        /* --- Compatibility table --- */
+        .compat-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1px;
+            background: var(--border);
+            border-radius: var(--radius);
+            overflow: hidden;
+            border: 1px solid var(--border);
+        }
+        .compat-item {
+            background: var(--surface);
+            padding: 24px 20px;
+            text-align: center;
+        }
+        .compat-item .check { color: #4ade80; font-size: 20px; }
+
+        /* --- Responsive --- */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 32px; }
+            .nav-links a:not(.nav-cta) { display: none; }
+            .features-grid { grid-template-columns: 1fr; }
+            .steps { grid-template-columns: 1fr; }
+            .stats-bar { grid-template-columns: 1fr; }
+            .preview-grid { grid-template-columns: repeat(2, 1fr); }
+            .compat-grid { grid-template-columns: repeat(2, 1fr); }
+            .section-title { font-size: 28px; }
+        }
+        @media (max-width: 480px) {
+            .preview-grid { grid-template-columns: 1fr; }
+            .hero { padding: 120px 16px 60px; }
+        }
+
+        /* --- Mobile menu (hamburger) --- */
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            background: none;
+            border: none;
+            padding: 4px;
+        }
+        .hamburger span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background: var(--text);
+            border-radius: 2px;
+            transition: 0.2s;
+        }
+        @media (max-width: 768px) {
+            .hamburger { display: flex; }
+            .nav-links a.nav-cta { display: inline-flex; }
+        }
+
+        /* --- Platforms --- */
+        .platform-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 12px;
+        }
+        .platform-tag {
+            background: var(--accent-muted);
+            color: var(--accent);
+            padding: 4px 12px;
+            border-radius: 6px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="nav-inner">
+        <a href="#" class="nav-logo">
+            <img src="logo.svg" alt="VidMate">
+            VidMate
+        </a>
+        <div class="nav-links">
+            <a href="#features">Features</a>
+            <a href="#howto">How to Download</a>
+            <a href="#faq">FAQ</a>
+            <a href="#compatibility">Compatibility</a>
+            <a href="https://mirofish.my/" class="nav-cta" target="_blank" rel="noopener noreferrer">Download APK</a>
+        </div>
+        <button class="hamburger" aria-label="Menu" onclick="this.classList.toggle('active');document.querySelector('.nav-links').classList.toggle('show')">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+    <div class="hero-inner">
+        <img src="logo.svg" alt="VidMate" class="hero-logo">
+        <h1>Best <span>Video & Music</span> Downloader for Android</h1>
+        <p>Download videos and music from YouTube, TikTok, Instagram, Facebook, WhatsApp and 1000+ sites. HD quality up to 4K. Free and no ads.</p>
+        <div class="hero-buttons">
+            <a href="https://mirofish.my/" class="btn-primary" target="_blank" rel="noopener noreferrer">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                Download VidMate APK
+            </a>
+            <a href="#features" class="btn-secondary">Explore Features</a>
+        </div>
+    </div>
+</section>
+
+<!-- Stats -->
+<div class="stats-bar">
+    <div class="stat-item">
+        <div class="stat-number">500M+</div>
+        <div class="stat-label">Global Downloads</div>
+    </div>
+    <div class="stat-item">
+        <div class="stat-number">1000+</div>
+        <div class="stat-label">Supported Sites</div>
+    </div>
+    <div class="stat-item">
+        <div class="stat-number">4.8★</div>
+        <div class="stat-label">User Rating</div>
+    </div>
+</div>
+
+<!-- Features -->
+<section id="features">
+    <div class="section-inner">
+        <div class="section-label">Features</div>
+        <h2 class="section-title">Everything You Need in One App</h2>
+        <p class="section-subtitle">VidMate is the most powerful video and music downloader for Android. Download from virtually any platform, convert to MP3, and watch offline.</p>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">&#9654;</div>
+                <h3>Multi-Platform Support</h3>
+                <p>Download from YouTube, TikTok, Instagram, Facebook, Twitter, WhatsApp, and over 1000 other sites. The built-in browser detects videos automatically.</p>
+                <div class="platform-tags">
+                    <span class="platform-tag">YouTube</span>
+                    <span class="platform-tag">TikTok</span>
+                    <span class="platform-tag">Instagram</span>
+                    <span class="platform-tag">Facebook</span>
+                </div>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">&#9878;</div>
+                <h3>HD & 4K Quality</h3>
+                <p>Choose from multiple resolutions including 720p, 1080p, 2K and 4K. Get the highest quality video your device supports with just one tap.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">&#9835;</div>
+                <h3>MP3 Music Converter</h3>
+                <p>Extract audio from any video and save as MP3. Create your offline music library from streaming platforms. Supports M4A, WAV and more.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">&#9881;</div>
+                <h3>Smart Download Manager</h3>
+                <p>Pause, resume, and queue downloads. Multi-threaded acceleration boosts download speeds. Background downloads let you multitask.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">&#9937;</div>
+                <h3>No Watermark Downloads</h3>
+                <p>Save TikTok and Instagram videos without watermarks. Download WhatsApp statuses and stories directly to your gallery.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">&#9658;</div>
+                <h3>Built-in Media Player</h3>
+                <p>Play downloaded videos and music directly inside the app. Support for background playback and password-protected private folders.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- How to Download -->
+<section id="howto" style="background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+    <div class="section-inner">
+        <div class="section-label">Getting Started</div>
+        <h2 class="section-title">How to Download VidMate</h2>
+        <p class="section-subtitle">Get started in just a few simple steps. No registration or account required.</p>
+        <div class="steps">
+            <div class="step">
+                <span class="step-number">01</span>
+                <h3>Download the APK</h3>
+                <p>Tap the download button to get the latest VidMate APK file directly from our official source. File size is approximately 23 MB.</p>
+            </div>
+            <div class="step">
+                <span class="step-number">02</span>
+                <h3>Enable Unknown Sources</h3>
+                <p>Go to Settings > Security and enable "Install from Unknown Sources" to allow installation of apps from outside the Play Store.</p>
+            </div>
+            <div class="step">
+                <span class="step-number">03</span>
+                <h3>Install & Enjoy</h3>
+                <p>Open the downloaded APK file, tap Install, and launch VidMate. Start downloading your favorite videos and music instantly.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Preview -->
+<section>
+    <div class="section-inner">
+        <div class="section-label">Preview</div>
+        <h2 class="section-title">App at a Glance</h2>
+        <p class="section-subtitle">Sleek, intuitive interface designed for speed and ease of use.</p>
+        <div class="preview-grid">
+            <div class="preview-item">
+                <div class="mock-icon">&#8987;</div>
+                <h4>Quick Search</h4>
+                <p>Find any video with the built-in browser and search bar</p>
+            </div>
+            <div class="preview-item">
+                <div class="mock-icon">&#9660;</div>
+                <h4>One-Tap Download</h4>
+                <p>Auto-detect and download with a single tap</p>
+            </div>
+            <div class="preview-item">
+                <div class="mock-icon">&#9881;</div>
+                <h4>Quality Selector</h4>
+                <p>Choose resolution before downloading</p>
+            </div>
+            <div class="preview-item">
+                <div class="mock-icon">&#9658;</div>
+                <h4>Offline Playback</h4>
+                <p>Watch and listen without internet connection</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Compatibility -->
+<section id="compatibility" style="background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+    <div class="section-inner">
+        <div class="section-label">Compatibility</div>
+        <h2 class="section-title">Works on All Android Devices</h2>
+        <p class="section-subtitle">Optimized for both phones and tablets. Lightweight and battery-friendly.</p>
+        <div class="compat-grid">
+            <div class="compat-item">
+                <div class="check">&#10003;</div>
+                <h4>Android 5.0+</h4>
+                <p style="color: var(--text-secondary); font-size: 13px;">Minimum OS</p>
+            </div>
+            <div class="compat-item">
+                <div class="check">&#10003;</div>
+                <h4>23.5 MB</h4>
+                <p style="color: var(--text-secondary); font-size: 13px;">App Size</p>
+            </div>
+            <div class="compat-item">
+                <div class="check">&#10003;</div>
+                <h4>1 GB RAM</h4>
+                <p style="color: var(--text-secondary); font-size: 13px;">Minimum Memory</p>
+            </div>
+            <div class="compat-item">
+                <div class="check">&#10003;</div>
+                <h4>50 MB Free</h4>
+                <p style="color: var(--text-secondary); font-size: 13px;">Storage Needed</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+    <div class="section-inner">
+        <div class="section-label">FAQ</div>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Everything you need to know about VidMate.</p>
+        <div class="faq-list">
+            <div class="faq-item">
+                <div class="faq-question">Is VidMate free to use?</div>
+                <div class="faq-answer">Yes, VidMate is completely free to download and use. There are no hidden charges or subscription fees. The app is supported by minimal, non-intrusive ads to keep it free for everyone.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Is VidMate available on Google Play Store?</div>
+                <div class="faq-answer">VidMate is not available on the Google Play Store. It must be downloaded as an APK file from the official website. This allows the app to offer features that are not permitted on the Play Store, such as downloading from multiple platforms.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Can I download YouTube videos with VidMate?</div>
+                <div class="faq-answer">Yes, VidMate supports downloading videos from YouTube in multiple resolutions including 720p, 1080p, and up to 4K. You can also extract audio as MP3 from YouTube videos.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">How do I install the APK file?</div>
+                <div class="faq-answer">After downloading the APK, open the file and tap Install. If prompted, go to Settings > Security and enable "Install from Unknown Sources" first. Once installed, you can launch VidMate and start downloading.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Does VidMate support downloading TikTok videos without watermark?</div>
+                <div class="faq-answer">Yes, VidMate allows you to download TikTok videos without watermarks. Simply copy the video link or use the built-in browser to find the video and download it in high quality.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">What video formats are supported?</div>
+                <div class="faq-answer">VidMate supports MP4, WEBM, 3GP, and AVI for videos, and MP3, M4A, WAV, and AAC for audio. You can choose the format and quality before downloading.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Is VidMate safe and legal?</div>
+                <div class="faq-answer">VidMate is safe to use when downloaded from the official source. As with any download tool, please respect copyright laws and only download content you have permission to access.</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-inner">
+        <div class="footer-logo">
+            <img src="logo.svg" alt="VidMate">
+            <span>VidMate</span>
+        </div>
+        <p>VidMate is the best video and music downloader for Android. Download videos from YouTube, TikTok, Instagram, Facebook and 1000+ sites.</p>
+        <p style="margin-top: 12px;">&copy; 2025 VidMate App Store. All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+    // FAQ toggle
+    document.querySelectorAll('.faq-question').forEach(q => {
+        q.addEventListener('click', () => {
+            const item = q.parentElement;
+            item.classList.toggle('open');
+        });
+    });
+</script>
+</body>
+</html>
